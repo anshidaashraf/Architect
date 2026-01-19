@@ -1,0 +1,42 @@
+.main2{
+    background-image: url(hero_1.jpg);
+     background-size: cover;     
+    background-position: center; 
+    background-repeat: no-repeat;
+    min-height: 100vh;         
+}
+/* .submain2{
+    background-image: url(about_2.jpg);
+     background-repeat: no-repeat;
+    min-height: 100vh; 
+     */
+.qwe{
+    display: flex;
+    flex-direction: row;
+}
+.flex1{
+    display: flex;  
+    flex-wrap:wrap;
+    justify-content: space-around;
+}
+.flex2{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+}
+.flex3{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+ gap: 60px;
+}
+.contents{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around  ;
+}
+.submain2{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}

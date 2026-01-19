@@ -1,0 +1,13 @@
+.main2{
+    background-image: url(home3.jpg);
+     background-size: cover;     
+    background-position: center; 
+    background-repeat: no-repeat;
+    min-height: 100vh;         
+}
+.flex3{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+ gap: 60px;
+}   

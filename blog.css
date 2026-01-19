@@ -1,0 +1,12 @@
+.main2{
+    background-image: url(img_4.jpg);
+     background-size: cover;     
+    background-position: center; 
+    background-repeat: no-repeat;
+    min-height: 100vh;         
+}
+.contents{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around  ;
+}

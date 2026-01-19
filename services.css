@@ -1,0 +1,17 @@
+.main2{
+    background-image: url(home7.jpeg);
+     background-size: cover;     
+    background-position: center; 
+    background-repeat: no-repeat;
+    min-height: 100vh;         
+}
+.flex1{
+    display: flex;  
+    flex-wrap:wrap;
+    justify-content: space-around;
+}
+.flex2{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+}
